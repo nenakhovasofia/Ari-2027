@@ -37,10 +37,10 @@ button{cursor:pointer;color:inherit;background:none;border:none;font:inherit;tou
 </style>
 <main><div id=sky></div><div class=grain></div>
 <header><div class=orn>✦</div><h1 aria-live=polite>Как думаешь, куда мы<br>сегодня отправимся?</h1></header>
-<div id=world><img id=moon src="assets/image-01.png" alt="">
-<div id=rose><img src="assets/image-02.png" alt="Роза под куполом"></div>
-<div id=girl><div class=wrap id=back><img src="assets/image-03.png" alt=""></div><img id=ari src="assets/image-04.png" alt="Ари">
-<div class=wrap id=scarf><img id=end src="assets/image-05.png" alt=""></div></div></div>
+<div id=world><img id=moon src="image-01.png" alt="">
+<div id=rose><img src="image-02.png" alt="Роза под куполом"></div>
+<div id=girl><div class=wrap id=back><img src="image-03.png" alt=""></div><img id=ari src="image-04.png" alt="Ари">
+<div class=wrap id=scarf><img id=end src="image-05.png" alt=""></div></div></div>
 <button id=go>5</button><button id=reset aria-label="Сначала" hidden>↻</button><style>
 [hidden]{display:none!important}
 #atlas,#visit{position:absolute;inset:0;transition:opacity .6s}
@@ -50,7 +50,7 @@ button{cursor:pointer;color:inherit;background:none;border:none;font:inherit;tou
 #chart{position:absolute;inset:14% 0 4%}
 #routes{width:100%;height:100%;overflow:visible}
 .node,#ship{position:absolute;width:min(30vw,17dvh);aspect-ratio:1;transform:translate(-50%,-50%);padding:0}
-.art{display:block;width:100%;aspect-ratio:1;background-image:url("assets/image-06.png");background-size:200% 300%;filter:drop-shadow(0 4px 6px #07132c88);transition:transform .4s}
+.art{display:block;width:100%;aspect-ratio:1;background-image:url("image-06.png");background-size:200% 300%;filter:drop-shadow(0 4px 6px #07132c88);transition:transform .4s}
 .node:hover .art{transform:scale(1.07)}
 .node em{position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap;text-shadow:0 1px 4px #071029;font-size:clamp(14px,2.2dvh,24px)}
 .node strong{position:absolute;top:4%;right:-4%;width:25%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;border:1px solid;background:#142543;color:#acb4c2;font-size:clamp(13px,2.4dvh,24px)}
@@ -88,11 +88,11 @@ button{cursor:pointer;color:inherit;background:none;border:none;font:inherit;tou
 <section id=atlas hidden><h2>Карта путешествия</h2><div id=hint aria-live=polite></div>
 <div id=chart><svg id=routes><path id=trail fill="none" stroke="#ffe4a3" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8"/><path id=last fill="none" stroke="#aaaec5" stroke-width="2" stroke-dasharray="3 8"/></svg></div></section>
 <section id=visit hidden><h2 id=name></h2><div class=art id=portrait></div><p id=story></p><button class=gold id=play>Запустить автомат</button>
-<div id=machine hidden><img src="assets/image-07.png" alt=""><div class=question>Сколько раз мы виделись<br>за этот год?</div><div id=digits role=img></div><button id=spin aria-label="Потянуть рычаг"><span id=stick></span><span id=ball></span></button></div>
+<div id=machine hidden><img src="image-07.png" alt=""><div class=question>Сколько раз мы виделись<br>за этот год?</div><div id=digits role=img></div><button id=spin aria-label="Потянуть рычаг"><span id=stick></span><span id=ball></span></button></div>
 <button id=return>← На карту</button></section>
 <style>
 #garden{position:absolute;inset:0;overflow:hidden;user-select:none;touch-action:none;background:radial-gradient(ellipse at 50% 80%,#ed93baad,transparent 70%);--size:min(170vw,154dvh);--ground:61%}
-.piece{display:block;background-image:url("assets/image-08.png");background-size:300% 300%;aspect-ratio:1;clip-path:inset(0 1% 2% 1%)}
+.piece{display:block;background-image:url("image-08.png");background-size:300% 300%;aspect-ratio:1;clip-path:inset(0 1% 2% 1%)}
 #garden h2{font:italic min(6.8vw,4.2dvh) Georgia;color:#ffe3a1;margin:4dvh 0 1.5dvh}
 #row{display:flex;justify-content:space-evenly;align-items:center;margin:auto;background:#ffe1e8;border:2px solid #fffcf2;border-radius:60px;padding:.6dvh;width:min(91vw,60dvh);box-shadow:0 4px 22px #290e3d44}
 #row .piece{width:14%;filter:brightness(0) opacity(.21)}
@@ -132,7 +132,7 @@ button{cursor:pointer;color:inherit;background:none;border:none;font:inherit;tou
 </section>
 <style>
 #fgarden{position:absolute;inset:0;overflow:hidden;user-select:none;touch-action:none;background:radial-gradient(ellipse at 50% 80%,#ed93baad,transparent 70%);--size:min(170vw,154dvh);--ground:61%}
-.piece{display:block;background-image:url("assets/image-09.png");background-size:300% 300%;aspect-ratio:1;clip-path:inset(0 1% 2% 1%)}
+.piece{display:block;background-image:url("image-09.png");background-size:300% 300%;aspect-ratio:1;clip-path:inset(0 1% 2% 1%)}
 #fgarden h2{font:italic min(6.8vw,4.2dvh) Georgia;color:#ffe3a1;margin:4dvh 0 1.5dvh}
 #frow{display:flex;justify-content:space-evenly;align-items:center;margin:auto;background:#ffe1e8;border:2px solid #fffcf2;border-radius:60px;padding:.6dvh;width:min(91vw,60dvh);box-shadow:0 4px 22px #290e3d44}
 #frow .piece{width:14%;filter:brightness(0) opacity(.21)}
@@ -172,7 +172,7 @@ button{cursor:pointer;color:inherit;background:none;border:none;font:inherit;tou
 <div id=letters hidden><div id=foxface></div><h2 id=noteTitle></h2><div id=guide aria-live=polite></div><div id=sheets></div><button class=gold id=nextNote hidden></button><button id=leaveFox>← На карту</button></div></section>
 <style>
 #fgarden{background:radial-gradient(ellipse at 50% 82%,#ffaf57ba,transparent 74%)}
-#fgarden .piece,#foxface{background-image:url("assets/image-10.png");background-size:200% 200%}
+#fgarden .piece,#foxface{background-image:url("image-10.png");background-size:200% 200%}
 #frow{background:#dfdeda}
 #frow .found{filter:none}
 #fgarden .resident{width:8%;bottom:97.9%;display:grid;place-items:center;aspect-ratio:1}
@@ -222,8 +222,8 @@ button{cursor:pointer;color:inherit;background:none;border:none;font:inherit;tou
 main:has(#companion:not([hidden])) #atlas h2{font-size:min(6vw,3.8dvh)}
 </style>
 <section id=forest hidden><h2>Планета Сони</h2>
-<div id=grove><img id=grass src="assets/image-11.png" alt=""><img class=lensTree src="assets/image-12.png" alt=""><img class="lensTree second" alt="">
-<div id=pairA></div><div id=pairS><img src="assets/image-13.png" alt="Соня с фотоаппаратом"></div>
+<div id=grove><img id=grass src="image-11.png" alt=""><img class=lensTree src="image-12.png" alt=""><img class="lensTree second" alt="">
+<div id=pairA></div><div id=pairS><img src="image-13.png" alt="Соня с фотоаппаратом"></div>
 <button id=invite class=gold>Забрать с собой<br>в путешествие</button>
 <div id=forestMsg aria-live=polite hidden>★ Теперь мы вместе!</div></div>
 <button class=gold id=leaveForest>← На карту</button></section>
@@ -264,7 +264,7 @@ main.ending #world{width:min(41vw,34dvh);top:70%}
 #finalSonya{position:absolute;width:100%;left:40%;bottom:-7%;animation:breathe 4s infinite alternate-reverse;transform-origin:bottom}
 </style>
 <section id=truth hidden><div id=stage>
-<img id=orb src="assets/image-14.png" alt="Планета Правды"><button id=post><span>Узнать<br>правду</span></button>
+<img id=orb src="image-14.png" alt="Планета Правды"><button id=post><span>Узнать<br>правду</span></button>
 <div id=orbit>
 <svg id=flag viewBox="0 0 1000 1000" role="img" aria-label="Я тебя люблю, Ари ❤️">
 <defs><linearGradient id=silkBanner x2="1" y2="1"><stop stop-color="#ffedbd"/><stop offset=".48" stop-color="#fff7dd"/><stop offset="1" stop-color="#ffdfa1"/></linearGradient>
@@ -274,9 +274,9 @@ main.ending #world{width:min(41vw,34dvh);top:70%}
 <text font-family="Georgia,serif" font-size="52" font-weight="bold" font-style="italic" fill="#912135"><textPath href="#baseline" textLength="460" lengthAdjust="spacingAndGlyphs">Я тебя люблю, Ари</textPath></text>
 <path id=love fill="#d52b42" d="M0 18 C-48 -10 -12 -38 0 -18 C12 -38 48 -10 0 18"/></g>
 </svg>
-<button id=plane aria-label="Запустить самолёт"><img src="assets/image-15.png" alt=""></button></div>
+<button id=plane aria-label="Запустить самолёт"><img src="image-15.png" alt=""></button></div>
 </div><button class=gold id=backMap>На карту</button></section>
-<img id=thanks hidden src="assets/image-16.png" alt="Спасибо за прохождение!">
+<img id=thanks hidden src="image-16.png" alt="Спасибо за прохождение!">
 </main>
 <script>
 const q=s=>document.querySelector(s),m=q('main'),btn=q('#go'),resetBtn=q('#reset');
@@ -327,7 +327,7 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)')
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,reduce.matches?0:ms))
 function paint(el,j){
  el.style.backgroundPosition=((j-1)%2)*100+'% '+Math.floor((j-1)/2)*50+'%'
- if(!j){el.style.backgroundImage='url("assets/image-17.png")';el.style.backgroundSize='93%';el.style.backgroundRepeat='no-repeat';el.style.backgroundPosition='center'}
+ if(!j){el.style.backgroundImage='url("image-17.png")';el.style.backgroundSize='93%';el.style.backgroundRepeat='no-repeat';el.style.backgroundPosition='center'}
 }
 const nodes=titles.map((label,j)=>{
  const el=document.createElement('button')
